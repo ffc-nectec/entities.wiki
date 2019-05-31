@@ -1,0 +1,20 @@
+graph LR
+    'identities---person.idcard
+    'firstname---person.fname
+    'lastname---person.lname
+    'prename---person.titlename
+    'sex---person.sex
+    'birthDate---person.birth
+
+    'death---deadcause
+    'death---odisease
+    'death---cdeatha
+    'death---cdeathb
+    'death---cdeathc
+    'death---cdeathd
+
+    subgraph chronics
+        person.hcode
+        personchronic.pid
+        personchronic.pcucodeperson
+    end

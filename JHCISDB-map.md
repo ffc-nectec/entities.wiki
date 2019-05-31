@@ -1,4 +1,4 @@
 
 # JHCIS map to...
-##### [HealthCareService](jhcisdb/HealthCareService.mermaid)
+##### HealthCareService
 <img src="jhcisdb/svg/HealthCareService.mermaid.svg">

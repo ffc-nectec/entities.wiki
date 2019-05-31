@@ -1,0 +1,39 @@
+graph LR
+    'nextAppoint---visithomehealthindividual.dateappoint
+    subgraph diagnosises
+        disease---visitdiag.diagcode
+        dxType---visitdiag.dxtype
+        isContinued---visitdiag.conti
+    end
+    subgraph communityServices
+        detail---visithomehealthindividual.homehealthdetail
+        result---visithomehealthindividual.homehealthresult
+        plan---visithomehealthindividual.homehealthplan
+    end
+    subgraph ncdScreen
+        hasDmInFamily---ncd_person_ncd_screen.hasDmInFamily
+        hasHtInFamily---ncd_person_ncd_screen.hasHtInFamily
+        smoke---ncd_person_ncd_screen.smoke
+        alcohol---ncd_person_ncd_screen.alcohol
+        bloodSugar---ncd_person_ncd_screen.bloodSugar
+        weight---ncd_person_ncd_screen.weight
+        height---ncd_person_ncd_screen.height
+        waist---ncd_person_ncd_screen.waist
+        bloodPressure---ncd_person_ncd_screen.bloodPressureD1
+        bloodPressure2nd---ncd_person_ncd_screen.bloodPressureS2
+    end
+
+    'principleDx---diagnosises.dxType=PRINCIPLE_DX
+
+    'syntom---visit.symptoms
+    'time---visit.timestart
+    'endTime---visit.timeend
+    'suggestion---visit.suggest
+    'weight---visit.weight
+    'height---visit.height
+    'waist---visit.waist
+    'ass---visit.ass
+    'bloodPressure---visit.pressure
+    'pulseRate---visit.pulse
+    'bodyTemperature---visit.temperature
+    'note---visit.diagnote

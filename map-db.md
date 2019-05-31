@@ -1,3 +1,3 @@
 
-##### [HealthCareService](./jhcisdb\HealthCareService.mermaid)
-<img src="./jhcisdb\svg\HealthCareService.mermaid.svg">
+##### [HealthCareService](jhcisdb/HealthCareService.mermaid)
+<img src="jhcisdb/svg/HealthCareService.mermaid.svg">

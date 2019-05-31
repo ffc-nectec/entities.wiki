@@ -1,1 +1,3 @@
-Welcome to the entities wiki!
+
+##### [HealthCareService](./jhcisdb\HealthCareService.mermaid)
+<img src="./jhcisdb\svg\HealthCareService.mermaid.svg">

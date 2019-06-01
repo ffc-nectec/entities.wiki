@@ -1,11 +1,15 @@
 
 # JHCIS map to...
 
-[User](#User)  
-[HealthCareService](#HealthCareService)  
-[Person](#Person)  
-[Village](#Village)  
-[House](#House)
+[- User => user](#User)  
+
+[- HealthCareService => visit, visithomehealthindividual, visitdiag, ncd_person_ncd_screen](#HealthCareService)  
+
+[- Person => person, persondeath, personchronic](#Person)  
+
+[- Village => village](#Village)  
+
+[- House => house](#House)
 
 ## User
 <img src="jhcisdb/svg/User.mermaid.svg">

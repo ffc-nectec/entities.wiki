@@ -1,20 +1,30 @@
 graph LR
-    'identities---person.idcard
-    'firstname---person.fname
-    'lastname---person.lname
-    'prename---person.titlename
-    'sex---person.sex
-    'birthDate---person.birth
+    identities---person.idcard
+    firstname---person.fname
+    lastname---person.lname
+    prename---person.titlename
+    sex---person.sex
+    birthDate---person.birth
 
-    'death---persondeath.deadcause
-    'death---persondeath.odisease
-    'death---persondeath.cdeatha
-    'death---persondeath.cdeathb
-    'death---persondeath.cdeathc
-    'death---persondeath.cdeathd
+    subgraph death
+        date---persondeath.deaddate
+        causes---persondeath.deadcause
+        causes---persondeath.odisease
+        causes---persondeath.cdeatha
+        causes---persondeath.cdeathb
+        causes---persondeath.cdeathc
+        causes---persondeath.cdeathd
+    end
 
     subgraph chronics
-        person.hcode
-        personchronic.pid
-        personchronic.pcucodeperson
+        subgraph disease
+            icd10---diseasecode
+            name---diseasename
+            isChronic---codechronic
+            isNCD---n1(ncdsFilter)
+            n1(ncdsFilter)---i1(diseasecode)
+            style n1 fill:#f9f,stroke:#333,stroke-width:4px,stroke-dasharray: 5, 5
+        end
+        diagDate---c1(LocalDate.now //because commment code)
+        style c1 fill:#dd0,stroke:#333,stroke-width:4px,stroke-dasharray: 5, 5
     end

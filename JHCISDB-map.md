@@ -11,3 +11,6 @@
 
 ##### Village
 <img src="jhcisdb/svg/Village.mermaid.svg">
+
+##### House
+<img src="jhcisdb/svg/House.mermaid.svg">

@@ -1,16 +1,23 @@
 
 # JHCIS map to...
-##### User
+
+[User](#User)  
+[HealthCareService](#HealthCareService)  
+[Person](#Person)  
+[Village](#Village)  
+[House](#House)
+
+## User
 <img src="jhcisdb/svg/User.mermaid.svg">
 
-##### HealthCareService
+## HealthCareService
 <img src="jhcisdb/svg/HealthCareService.mermaid.svg">
 
-##### Person
+## Person
 <img src="jhcisdb/svg/Person.mermaid.svg">
 
-##### Village
+## Village
 <img src="jhcisdb/svg/Village.mermaid.svg">
 
-##### House
+## House
 <img src="jhcisdb/svg/House.mermaid.svg">

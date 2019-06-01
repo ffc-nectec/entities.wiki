@@ -8,3 +8,6 @@
 
 ##### Person
 <img src="jhcisdb/svg/Person.mermaid.svg">
+
+##### Village
+<img src="jhcisdb/svg/Village.mermaid.svg">

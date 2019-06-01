@@ -1,0 +1,8 @@
+graph LR
+    name---v1(village.villname)
+    location-->l2(location)
+    subgraph places
+        villageName---v2(village.villname)
+        l2(location)---village.longitude
+        l2(location)---village.latitude
+    end

@@ -1,5 +1,13 @@
 graph LR
-    'nextAppoint---visithomehealthindividual.dateappoint
+    subgraph link
+        visit.pcucode
+        visit.visitno
+        visit.pid
+        visit.rightcode
+        visit.rightno
+        visit.hosmain
+        visit.hossub
+    end
     subgraph diagnosises
         disease---visitdiag.diagcode
         dxType---visitdiag.dxtype
@@ -23,17 +31,18 @@ graph LR
         bloodPressure2nd---ncd_person_ncd_screen.bloodPressureS2
     end
 
-    'principleDx---diagnosises.dxType=PRINCIPLE_DX
+    nextAppoint---visithomehealthindividual.dateappoint
+    principleDx---diagnosises.dxType=PRINCIPLE_DX
 
-    'syntom---visit.symptoms
-    'time---visit.timestart
-    'endTime---visit.timeend
-    'suggestion---visit.suggest
-    'weight---visit.weight
-    'height---visit.height
-    'waist---visit.waist
-    'ass---visit.ass
-    'bloodPressure---visit.pressure
-    'pulseRate---visit.pulse
-    'bodyTemperature---visit.temperature
-    'note---visit.diagnote
+    syntom---visit.symptoms
+    time---visit.timestart
+    endTime---visit.timeend
+    suggestion---visit.suggest
+    w1(weight)---visit.weight
+    h(height)---visit.height
+    w2(waist)---visit.waist
+    ass---visit.ass
+    b(bloodPressure)---visit.pressure
+    pulseRate---visit.pulse
+    bodyTemperature---visit.temperature
+    note---visit.diagnote

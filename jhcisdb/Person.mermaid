@@ -2,7 +2,7 @@ graph LR
     identities---person.idcard
     firstname---person.fname
     lastname---person.lname
-    prename---person.titlename
+    prename---ctitle.titlename
     sex---person.sex
     birthDate---person.birth
 
@@ -15,7 +15,26 @@ graph LR
         causes---persondeath.cdeathc
         causes---persondeath.cdeathd
     end
-
+    subgraph link
+        person.pcucodeperson
+        person.hcode
+        person.pid
+        person.marystatus
+        cstatus.statusname
+        person.familyposition
+        cfamilyposition.famposname
+        person.familyno
+        person.father
+        person.fatherid
+        person.mother
+        person.motherid
+        person.mate
+        person.mateid
+        person.rightcode
+        person.rightno
+        person.hosmain
+        person.hossub
+    end
     subgraph chronics
         subgraph disease
             icd10---diseasecode

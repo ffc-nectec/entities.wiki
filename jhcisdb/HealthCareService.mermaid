@@ -10,6 +10,7 @@ graph LR
     end
     subgraph diagnosises
         disease---visitdiag.diagcode
+        id1["disease lookup icd10 from disease api"]
         dxType---visitdiag.dxtype
         isContinued---visitdiag.conti
     end
